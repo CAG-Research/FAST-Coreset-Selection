@@ -1,0 +1,18 @@
+numpy
+scipy
+scikit-learn
+pandas
+
+torch
+torchvision
+
+pillow
+tqdm
+
+# optional (used by visualization / analysis utilities)
+matplotlib
+seaborn
+
+# optional (if you use UMAP baselines elsewhere)
+umap-learn
+
